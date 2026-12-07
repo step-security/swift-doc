@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "SwiftDocOrg/swift-doc",
+    "synced_tag": "1.0.0-rc.1",
+    "synced_commit": "f935ebfe524a0ff27bda07dadc3662e3e45b5125",
+    "archived": true
+  }
+}
